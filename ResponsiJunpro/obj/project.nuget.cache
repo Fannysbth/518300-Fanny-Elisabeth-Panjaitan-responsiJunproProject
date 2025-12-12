@@ -1,11 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "Wt6c2YVtCb36wLqzGGVKlNYpHbIaPQ7F6JZj6TuFYsgyYEWQV+paKLLHrwqWLYVsRUB5oI0N8y+F64EGYDZy8Q==",
+  "dgSpecHash": "y+wkAhHMyDQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Fanny\\source\\repos\\ResponsiJunpro\\ResponsiJunpro\\ResponsiJunpro.csproj",
+  "projectFilePath": "C:\\Users\\fanny\\518300-Fanny-Elisabeth-Panjaitan-responsiJunproProject\\ResponsiJunpro\\ResponsiJunpro.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Fanny\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512",
-    "C:\\Users\\Fanny\\.nuget\\packages\\npgsql\\7.0.8\\npgsql.7.0.8.nupkg.sha512"
+    "C:\\Users\\fanny\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512",
+    "C:\\Users\\fanny\\.nuget\\packages\\npgsql\\7.0.8\\npgsql.7.0.8.nupkg.sha512",
+    "C:\\Users\\fanny\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.20\\microsoft.windowsdesktop.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\fanny\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.20\\microsoft.netcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\fanny\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.20\\microsoft.aspnetcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\fanny\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\7.0.20\\microsoft.netcore.app.host.win-x64.7.0.20.nupkg.sha512"
   ],
   "logs": []
 }

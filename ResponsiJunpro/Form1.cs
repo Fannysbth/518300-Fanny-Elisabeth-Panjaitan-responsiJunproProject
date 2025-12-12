@@ -261,6 +261,16 @@ namespace ResponsiJunpro
         {
             try
             {
+                decimal fitur = 0;
+                decimal bug = 0;
+
+                decimal.TryParse(tbfitur.Text, out fitur);
+                decimal.TryParse(tbbug.Text, out bug);
+
+                string status = cbstatus.Text.ToLower();
+
+                decimal gaji = HitungGaji(status, fitur, bug);
+
                 if (string.IsNullOrEmpty(tbnamadev.Text))
                 {
                     MessageBox.Show("Nama harus diisi!");
@@ -275,15 +285,7 @@ namespace ResponsiJunpro
                 }
 
 
-                decimal fitur = 0;
-                decimal bug = 0;
-
-                decimal.TryParse(tbfitur.Text, out fitur);
-                decimal.TryParse(tbbug.Text, out bug);
-
-                string status = cbstatus.Text.ToLower();
-
-                decimal gaji = HitungGaji(status, fitur, bug);
+                
 
                 using (var conn = new NpgsqlConnection(connString))
                 {
@@ -326,6 +328,11 @@ namespace ResponsiJunpro
         {
             try
             {
+                decimal fitur = decimal.Parse(tbfitur.Text);
+                decimal bug = decimal.Parse(tbbug.Text);
+                string status = cbstatus.Text.ToLower();
+
+                decimal gaji = HitungGaji(status, fitur, bug);
                 // ===== CEK BUDGET =====
                 string idProyek = cbproyek.SelectedValue.ToString();
                 string idDevLama = lbl_KaryawanTerpilih.Text;
@@ -342,11 +349,7 @@ namespace ResponsiJunpro
                     return;
                 }
 
-                decimal fitur = decimal.Parse(tbfitur.Text);
-                decimal bug = decimal.Parse(tbbug.Text);
-                string status = cbstatus.Text.ToLower();
-
-                decimal gaji = HitungGaji(status, fitur, bug);
+                
 
                 using (var conn = new NpgsqlConnection(connString))
                 {
